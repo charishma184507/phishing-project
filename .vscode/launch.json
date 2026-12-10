@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "PhishGuard: Launch Web Dashboard & API",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "PhishGuard: Run CLI Scanner",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/cli.py",
+      "args": ["scan", "http://paypal.com.account-update.xyz/login"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "PhishGuard: Run CLI Benchmark",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/cli.py",
+      "args": ["benchmark"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "PhishGuard: Run Unit Tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "unittest",
+      "args": ["tests/test_detection.py"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

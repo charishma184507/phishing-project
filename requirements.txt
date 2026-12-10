@@ -1,0 +1,9 @@
+# PhishGuard AI - Core Dependencies
+scikit-learn>=1.3.0
+numpy>=1.24.0
+requests>=2.31.0
+
+# Optional Web Framework (App runs out-of-the-box with built-in HTTP server or FastAPI)
+fastapi>=0.100.0
+uvicorn>=0.23.0
+beautifulsoup4>=4.12.0

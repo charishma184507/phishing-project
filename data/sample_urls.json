@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://www.google.com",
+    "category": "Legitimate",
+    "expected_verdict": "SAFE",
+    "description": "Official Google homepage with verified SSL certificate and clean structure."
+  },
+  {
+    "url": "https://github.com/torvalds/linux",
+    "category": "Legitimate",
+    "expected_verdict": "SAFE",
+    "description": "Official open-source repository on GitHub with standard HTTPS."
+  },
+  {
+    "url": "https://www.paypal.com/us/home",
+    "category": "Legitimate",
+    "expected_verdict": "SAFE",
+    "description": "Official PayPal payment portal with trusted domain and security headers."
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Phishing",
+    "category": "Legitimate",
+    "expected_verdict": "SAFE",
+    "description": "Wikipedia knowledge article on cybersecurity threats."
+  },
+  {
+    "url": "http://paypal.com.account-update.secureserver.xyz/webscr/login.php",
+    "category": "Phishing",
+    "expected_verdict": "PHISHING",
+    "description": "Subdomain masquerade: embeds 'paypal.com' inside an untrusted .xyz domain."
+  },
+  {
+    "url": "http://www.paypa1.com/cgi-bin/webscr?cmd=_login-run",
+    "category": "Phishing",
+    "expected_verdict": "PHISHING",
+    "description": "Typosquatting & Homoglyph: substitutes character '1' for letter 'l' in PayPal."
+  },
+  {
+    "url": "http://192.168.1.100/secure-banking/login.php",
+    "category": "Phishing",
+    "expected_verdict": "PHISHING",
+    "description": "Host obfuscation: uses raw IP address instead of registered domain name."
+  },
+  {
+    "url": "http://appleid-apple-support.icu/auth/login",
+    "category": "Phishing",
+    "expected_verdict": "PHISHING",
+    "description": "Brand combination with high-abuse .icu TLD and credential harvesting path."
+  },
+  {
+    "url": "http://https-chase-banking-secure.top/auth/verify",
+    "category": "Phishing",
+    "expected_verdict": "PHISHING",
+    "description": "HTTPS token deception: places 'https' in hostname over an unencrypted HTTP link."
+  },
+  {
+    "url": "https://bit.ly/3xY9qzL",
+    "category": "Suspicious",
+    "expected_verdict": "SUSPICIOUS",
+    "description": "Shortened URL masking destination endpoint."
+  }
+]

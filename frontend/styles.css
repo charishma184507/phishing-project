@@ -1,0 +1,66 @@
+/* PhishGuard AI - Custom Cybersecurity Glassmorphism Styles */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #070b14;
+}
+
+code, pre, .font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Cyber Matrix Background Grid */
+.cyber-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 242, 254, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 242, 254, 0.05) 1px, transparent 1px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1527;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c2d54;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00f2fe;
+}
+
+/* Glowing Border Elements */
+.glow-danger {
+  box-shadow: 0 0 25px -5px rgba(255, 42, 95, 0.4);
+  border-color: rgba(255, 42, 95, 0.7) !important;
+}
+
+.glow-safe {
+  box-shadow: 0 0 25px -5px rgba(0, 230, 118, 0.3);
+  border-color: rgba(0, 230, 118, 0.6) !important;
+}
+
+.glow-warning {
+  box-shadow: 0 0 25px -5px rgba(255, 179, 0, 0.3);
+  border-color: rgba(255, 179, 0, 0.6) !important;
+}
+
+/* Radar Pulse Animation */
+@keyframes radar-sweep {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.radar-sweep {
+  animation: radar-sweep 4s linear infinite;
+}

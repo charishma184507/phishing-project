@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start PhishGuard Web Server",
+      "type": "shell",
+      "command": "py app.py",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Run Detection Benchmark",
+      "type": "shell",
+      "command": "py cli.py benchmark",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Test Suite",
+      "type": "shell",
+      "command": "py -m unittest tests/test_detection.py",
+      "problemMatcher": []
+    }
+  ]
+}
